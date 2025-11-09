@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+numpy = "*"
+matplotlib = "*"
+matplotlib-inline = "*"
+ipykernel = "*"
+ipynb = "*"
+scipy = "*"
+scikit-learn = "*"
+pandas = "*"
+ipympl = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
